@@ -1,7 +1,7 @@
 
 Repo of my optimized adblock rules.
 
-MINI: 119K entries (Safe/Refined)
-MIDI: 163K entries (Safe/Refined)
-MAXI: 295K entries (Unrefined)
-ULTIMATE: 350K entries (Unrefined)
+MINI: 86K entries (Safe/Refined)
+MIDI: 133K entries (Safe/Refined)
+MAXI: 288K entries (Unrefined)
+ULTIMATE: 357K entries (Unrefined)
